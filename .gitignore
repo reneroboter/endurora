@@ -98,5 +98,5 @@ fabric.properties
 !.idea/runConfigurations
 
 # End of https://www.toptal.com/developers/gitignore/api/phpstorm+all,composer
-data/workouts.json
+data/*.json
 config.php
