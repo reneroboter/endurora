@@ -10,7 +10,8 @@
         }
     ],
     "require": {
-        "eluceo/ical": "^2.12"
+        "eluceo/ical": "^2.12",
+        "promphp/prometheus_client_php": "^2.14"
     },
     "require-dev": {
         "deployer/deployer": "^7.3"
